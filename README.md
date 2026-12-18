@@ -1,16 +1,58 @@
-# React + Vite
+![Expense Manager banner](docs/assets/banner.svg)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Expense Manager screenshot](docs/assets/screenshot.png)
 
-Currently, two official plugins are available:
+# Expense Manager
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A personal finance dashboard for tracking income and expenses, calculating total balance and managing transactions in the browser — with a fintech-style summary view, filters and local persistence.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- "Your money, at a glance" dashboard with a dark balance hero and an SVG donut showing the percentage of income spent, computed from your real totals
+- Income and expense stat cards with progress bars
+- Add income/expense entries with a segmented control and inline validation
+- Transaction list with All / Income / Expenses filters and an empty state
+- Edit transactions in a polished modal; delete with confirmation
+- Edits and deletions persist correctly to browser local storage
+- Shared state management with React Context API
+- Responsive Tailwind CSS interface with frosted navbar
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Tailwind CSS
+- React Context API
+- SweetAlert2
+- Browser local storage
+
+## Getting started
+
+```bash
+git clone https://github.com/Vexora-Tech/Expense-Manager.git
+cd Expense-Manager
+npm install
+npm run dev
+```
+
+## Available scripts
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Build for production
+npm run preview  # Preview the production build
+npm run lint     # Run ESLint
+```
+
+## Future improvements
+
+- Categories and dates
+- Monthly summaries and richer charts
+- Search and sorting
+- Export to CSV
+- User accounts and cloud sync
+- Tests and a live demo
+
+## Author
+
+Built by [Vansh Kumar](https://github.com/Vexora-Tech).
